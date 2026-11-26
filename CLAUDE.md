@@ -92,6 +92,11 @@ python build.py --serve --port 8000   # 빌드 후 http://localhost:8000
 | `material_titles.json` | 자료의 표시 제목·발제자 귀속·세 갈래 분류 | 워크플로 |
 | `gmail/attachments_saved.json` | 지메일 원문에서 꺼낸 첨부 목록 | 워크플로 |
 | `overrides.json` | 손으로 고치는 것 — `alias`·`active`·`alumni`·`affil` | 사람 |
+| `pdf_index.json` | 자료 key → `_harvest/pdf/` 의 PDF 이름. hwp·pptx·구글 문서를 PDF로 옮겨 둔 것을 원본 대신 싣는다 | 사람 |
+| `supplement.json` | 세 소스 밖에서 보탠 자료(모임 녹음을 옮긴 토론 녹취 등). 드라이브 뒤에 붙여 자료 번호를 밀지 않는다 | 사람 |
+
+새 회차는 `gmail/extract.json` 에 공지 스레드 기록을 덧붙여 만든다(2026-11-26, 2026년 9~11월 세 회차).
+**심사 중이거나 투고 준비 중인 원고는 파일도 서지도 싣지 않고, 회차 주제도 영문 제목 없이 한국어 설명으로만 적는다.**
 
 `overrides.json` 은 조립기가 마지막에 얹는다. 이름 이형(`chaeyoung yong` → `용채영`),
 현역/알럼나이 강제 지정, 소속을 여기에 적는다.
