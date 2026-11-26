@@ -1,5 +1,5 @@
 {
- "count": 18,
+ "count": 21,
  "items": [
   {
    "key": "gmail:Community Schools and the State in Ming China.hwp",
@@ -125,6 +125,27 @@
    "session": "2023-07-24",
    "theme": "hoewon-happyeong",
    "why": "'워크샵 청일전쟁 회차' 리딩 조율 메일(2023년 6월)의 참고 논문이고, 2023-07-24 워크샵 발제자 항목에 김민수 '청일전쟁 회차'가 명시돼 있다.",
+   "confidence": "high"
+  },
+  {
+   "key": "drive:1r-oP_9HjD-mk9v3bOq4vRlI5oY46mHhlTBIme00Zz_o",
+   "session": "2025-10-15",
+   "theme": "",
+   "why": "최인호 2025년 10월 발제 「홍대용의 미래지향적 천하관」의 발제문과 토론 메모(구글 문서, 2025-10-01 작성)",
+   "confidence": "high"
+  },
+  {
+   "key": "drive:1ZdRiNXLdCVrF6lGJ_jWiYd0pxlR7AyV9",
+   "session": "2025-10-15",
+   "theme": "",
+   "why": "같은 발제의 발표 슬라이드(표지 「한외사연구회 2025.10」)",
+   "confidence": "high"
+  },
+  {
+   "key": "drive:1ACxVPHLx2j9_7LkwS_9BJdUBYa7MkxWp",
+   "session": "2024-11-28",
+   "theme": "",
+   "why": "표지 「2024.11.28」, 작성자 jeeye — 송지예 11월 발표의 4쪽 발제문(사료·선행연구 목록 포함)",
    "confidence": "high"
   }
  ]

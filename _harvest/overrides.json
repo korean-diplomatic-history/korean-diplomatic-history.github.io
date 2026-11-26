@@ -68,7 +68,11 @@
     }
   },
   "exclude_materials": [
-    "gmail:자유의 삼전도.docx"
+    "gmail:자유의 삼전도.docx",
+    "drive:1KOvUettE7Lfu-FnEyZLFFP53E7XfdbME",
+    "drive:1NCDVX95Yy3CXuk3L7qdPkwXvD0ET30q7",
+    "drive:1rt5kO15rhjV0ms4rpJqhsdYSrn9agaHREtRPGQd_Jkk",
+    "gmail:동행삼록와 봉사조선일기 조약문 손병권.hwp"
   ],
   "keep_materials": [],
   "add_members": [

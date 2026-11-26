@@ -1,5 +1,5 @@
 {
- "count": 294,
+ "count": 295,
  "items": [
   {
    "key": "hys:201308201016359.pdf",
@@ -1889,17 +1889,17 @@
   },
   {
    "key": "drive:1r-oP_9HjD-mk9v3bOq4vRlI5oY46mHhlTBIme00Zz_o",
-   "title": "홍대용 발제 및 토론",
-   "author": "",
-   "presenter": "",
+   "title": "북학파의 우주론·인식론 변천 — 홍대용 발제문과 토론 메모",
+   "author": "최인호",
+   "presenter": "최인호",
    "group": "발제자료",
    "note": "회차·발제자 정보가 없어 presenter 비움"
   },
   {
    "key": "drive:1ZdRiNXLdCVrF6lGJ_jWiYd0pxlR7AyV9",
-   "title": "홍대용 발제 슬라이드",
-   "author": "",
-   "presenter": "",
+   "title": "홍대용의 미래지향적 천하관: 우주론과 인식론의 변환 (발표 슬라이드)",
+   "author": "최인호",
+   "presenter": "최인호",
    "group": "발제자료",
    "note": "파일명의 날짜(2025 10 15)·회람 표시(한외사)·판본 표시(수정) 제거. 회차 발제자 정보가 없어 presenter 비움"
   },
@@ -2000,9 +2000,9 @@
   },
   {
    "key": "drive:1ACxVPHLx2j9_7LkwS_9BJdUBYa7MkxWp",
-   "title": "11월 정례모임 발제문",
-   "author": "",
-   "presenter": "",
+   "title": "19세기 말 조선의 금광 개발과 글로벌 정치경제 발제문 — 사료와 선행연구",
+   "author": "송지예",
+   "presenter": "송지예",
    "group": "발제자료",
    "note": "회차·readings 정보가 없어 어떤 문헌 발제인지 특정 불가"
   },
@@ -2245,6 +2245,13 @@
    "presenter": "",
    "group": "독회문헌",
    "note": "파일명의 중복 표시 (1) 제거. 저자·저널 미확인이라 author 비움"
+  },
+  {
+   "key": "local:2026-11-26 김재영 발표 토론 녹취",
+   "title": "김재영 발표 토론 녹취 (2026년 11월 26일 모임)",
+   "author": "",
+   "presenter": "김재영",
+   "group": "발제자료"
   }
  ]
 }

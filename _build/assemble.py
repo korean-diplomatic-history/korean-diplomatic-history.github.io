@@ -387,6 +387,14 @@ def main() -> None:
         add_material(key=f"drive:{f['id']}", name=f["title"], origin="drive",
                      url=f.get("viewUrl", ""), bytes=f.get("fileSize"))
 
+    # --- 3b. 메일·드라이브 밖에서 보탠 자료 ----------------------------------
+    # 모임 녹음을 옮긴 토론 녹취처럼 세 소스 어디에도 없는 것. 맨 뒤에 붙여 기존 자료 번호를 밀지 않는다.
+    for r in read(H / "supplement.json", {"items": []})["items"]:
+        iso = r.get("session", "")
+        rid = add_material(key=r["key"], name=r["name"], origin=r.get("origin", "local"), session=iso)
+        if rid and iso in sessions and rid not in sessions[iso]["materials"]:
+            sessions[iso]["materials"].append(rid)
+
     # --- 4. 사람 -----------------------------------------------------------
     counts: dict[str, int] = defaultdict(int)
     talks: dict[str, int] = defaultdict(int)
@@ -607,6 +615,7 @@ def main() -> None:
     # 공개로 판정된 파일만 저장소의 files/ 로 옮긴다. 나머지는 _harvest 에만 둔다.
     pub = ROOT / "files"
     pub.mkdir(exist_ok=True)
+    pdf_of = read(H / "pdf_index.json", {})
     wanted = set()
     copied = skipped = 0
     for m in materials:
@@ -627,6 +636,12 @@ def main() -> None:
                 src = cand
                 base = cand.name
                 m["file"] = f"files/{base}"
+        # hwp·pptx·구글 문서를 PDF로 옮겨 둔 것이 있으면 그 PDF를 싣는다(_harvest/pdf_index.json, 파일은 _harvest/pdf/).
+        alt = pdf_of.get(m["key"])
+        if alt and (H / "pdf" / alt).exists():
+            src = H / "pdf" / alt
+            base = alt
+            m["file"] = f"files/{base}"
         if src is None or not src.exists():
             # 공개해도 될 글이지만 원본이 우리 손에 없다. 지메일 첨부는 내려받을 방법이
             # 없고, 드라이브 파일은 링크를 걸어도 열람 권한이 필요하다 — 목록에만 남긴다.

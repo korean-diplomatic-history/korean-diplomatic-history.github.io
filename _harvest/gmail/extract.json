@@ -1,5 +1,5 @@
 {
- "count": 151,
+ "count": 154,
  "threads": [
   {
    "thread_id": "1463b9fbda5c6066",
@@ -7708,6 +7708,100 @@
     "https://distanthead.com/"
    ],
    "excerpt_text": ""
+  },
+  {
+   "category": "모임공지",
+   "group": "한국외교사연구회",
+   "meeting_time": "19:00-21:00 (18:30 저녁만찬)",
+   "venue": "동아시아연구원(EAI) 3층 회의실",
+   "format": "하이브리드",
+   "status": "개최",
+   "readings": [],
+   "attachments": [],
+   "links": [],
+   "excerpt_text": "",
+   "thread_id": "1a07ae3ff9488766",
+   "session_label": "2026년 9월 연구회",
+   "meeting_date": "2026-09-23",
+   "summary": "조교 조도영이 보낸 2026년 9월 연구회 공지. 김봉진 교수의 「근현대 한일관계 속 일본, 일본의 마음」 발표.",
+   "presenters": [
+    {
+     "name": "김봉진",
+     "role": "발표",
+     "topic": "근현대 한일관계 속 일본, 일본의 마음"
+    }
+   ],
+   "participants": [
+    "김봉진",
+    "최인호",
+    "김민수"
+   ]
+  },
+  {
+   "category": "모임공지",
+   "group": "한국외교사연구회",
+   "meeting_time": "19:00-21:00 (18:30 저녁만찬)",
+   "venue": "동아시아연구원(EAI) 3층 회의실",
+   "format": "하이브리드",
+   "status": "개최",
+   "readings": [],
+   "attachments": [],
+   "links": [],
+   "excerpt_text": "",
+   "thread_id": "1a128fd339d9be82",
+   "session_label": "2026년 10월 연구회",
+   "meeting_date": "2026-10-27",
+   "summary": "조교 조도영이 보낸 2026년 10월 연구회 공지(10월 27일 화요일로 정정). 송지예·권민주 공동 원고 발표.",
+   "presenters": [
+    {
+     "name": "송지예",
+     "role": "발표",
+     "topic": "식민 제국과 비인간 동물 (권민주와 공동 원고)"
+    },
+    {
+     "name": "권민주",
+     "role": "발표",
+     "topic": "식민 제국과 비인간 동물 (송지예와 공동 원고)"
+    }
+   ],
+   "participants": [
+    "송지예",
+    "권민주",
+    "최인호"
+   ]
+  },
+  {
+   "category": "모임공지",
+   "group": "한국외교사연구회",
+   "meeting_time": "19:00-21:00 (18:30 저녁만찬)",
+   "venue": "동아시아연구원(EAI) 3층 회의실",
+   "format": "하이브리드",
+   "status": "개최",
+   "readings": [],
+   "attachments": [],
+   "links": [],
+   "excerpt_text": "",
+   "thread_id": "1a1cea25568aaecd",
+   "session_label": "2026년 11월 연구회",
+   "meeting_date": "2026-11-26",
+   "summary": "조교 조도영이 보낸 2026년 11월 연구회 공지. 김재영 교수의 삼국시대 관련 원고 발표.",
+   "presenters": [
+    {
+     "name": "김재영",
+     "role": "발표",
+     "topic": "고대 한국 삼국시대에서 다시 본 역사적 동아시아"
+    }
+   ],
+   "participants": [
+    "김재영",
+    "하영선",
+    "김종학",
+    "송지예",
+    "김봉진",
+    "허수진",
+    "변성호",
+    "최인호"
+   ]
   }
  ]
 }
