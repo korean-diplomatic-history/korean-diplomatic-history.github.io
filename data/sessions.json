@@ -7800,11 +7800,15 @@
      "name": "김봉진",
      "topic": "근현대 한일관계 속 일본, 일본의 마음",
      "role": "발표",
-     "materials": []
+     "materials": [
+      "m0270"
+     ]
     }
    ],
    "readings": [],
-   "materials": [],
+   "materials": [
+    "m0270"
+   ],
    "record": "",
    "record_source": null,
    "notes": [],
